@@ -50,7 +50,6 @@ public class CharacterController {
         statusLabel.setText("Ready - Character Manager v0.7");
     }
 
-    
     public void setManager(CharacterManager manager) {
         this.manager = manager;
         refreshList();
@@ -60,6 +59,32 @@ public class CharacterController {
     private void refreshList() {
         if (manager == null) {
             return;
+        }
+
+        cardsBox.getChildren().clear();
+
+        for (com.unpri.charactermanager.model.Character character
+                : manager.getAllCharacters()) {
+
+            VBox card = new VBox(8);
+
+            Label nameLabel = new Label(character.getName());
+            Label typeLabel = new Label("Type: " + character.getType());
+            Label levelLabel = new Label("Level: " + character.getLevel());
+
+            card.getChildren().addAll(
+                nameLabel,
+                typeLabel,
+                levelLabel
+            );
+
+            card.setStyle(
+                "-fx-padding: 12;" +
+                "-fx-background-color: #f1f5f9;" +
+                "-fx-background-radius: 8;"
+            );
+
+            cardsBox.getChildren().add(card);
         }
 
         countLabel.setText(
@@ -75,10 +100,13 @@ public class CharacterController {
 
     @FXML
     private void handleSave() {
+        if (manager == null) {
+            messageLabel.setText("Character Manager is not ready!");
+            return;
+        }
+
         String name = nameField.getText();
-
         CharacterType type = typeCombo.getValue();
-
         int level = levelSpinner.getValue();
 
         try {
@@ -109,5 +137,4 @@ public class CharacterController {
         levelSpinner.getValueFactory().setValue(1);
         messageLabel.setText("");
     }
-
 }
