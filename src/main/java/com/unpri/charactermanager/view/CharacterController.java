@@ -53,13 +53,24 @@ public class CharacterController {
     
     public void setManager(CharacterManager manager) {
         this.manager = manager;
+        refreshList();
+    }
 
-        if (this.manager != null) {
-            statusLabel.setText(
-                "Ready - " + this.manager.getTotalCharacters()
-                + " characters"
-            );
+    @FXML
+    private void refreshList() {
+        if (manager == null) {
+            return;
         }
+
+        countLabel.setText(
+            String.valueOf(manager.getTotalCharacters())
+        );
+
+        avgLevelLabel.setText(
+            String.format("%.1f", manager.getAverageLevel())
+        );
+
+        statusLabel.setText("Character data loaded successfully");
     }
 
 }
