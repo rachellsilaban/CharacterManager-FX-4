@@ -55,7 +55,8 @@ public class ModelCheck {
         // 8. Menguji pemeriksaan nama
         check("Memeriksa nama karakter",
                 manager.isNameTaken("Arjuna")
-                && !manager.isNameTaken("ARJUNA"));
+                && manager.isNameTaken("ARJUNA")
+                && !manager.isNameTaken("Gatotkaca"));
 
         System.out.println("\n=== HASIL PENGUJIAN ===");
         System.out.println("Berhasil : " + passed);
