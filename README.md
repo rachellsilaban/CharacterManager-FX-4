@@ -429,8 +429,8 @@ Dokumen analisis individu dibuat oleh setiap anggota kelompok sebagai bagian dar
 
 Tautan dokumen analisis individu:
 
-- **Rachel Silaban:** [Dokumen Analisis Individu](https://1drv.ms/w/c/8cf06abcf94f4402/IQBNyfkQjZZQT5R5m-iAHL2AAf3Y0TI8WVt8e9ZvMborSaI?e=BwNUSa)
-- **Putri Sumbayak:** [Dokumen Analisis Individu](https://docs.google.com/document/d/1TVo8k1fTfrT7_KNFT-rT9kiXLH6QL3GDx3u5vywmULg/edit?usp=sharing)
+- **Rachel Silaban:** [Dokumen Analisis Individu](https://docs.google.com/document/d/1vpI2IA_fNmQOztL-N5VeM6bLuF4G9I5bH8Rwc4cXfZA/edit?usp=sharing)
+- **Putri Sumbayak:** [Dokumen Analisis Individu](https://docs.google.com/document/d/1a02K3OqOZZQ20DJqhFdWN9vU9JVBpK8N095RbIxn6ew/edit?usp=sharing)
 - **Sola Surbakti:** [Dokumen Analisis Individu](https://docs.google.com/document/d/1Z1AHTEHjvEkgn9yaxYuFIR9SbYAsSQV_8l70IoHQN7E/edit?usp=sharing)
 
 ---
